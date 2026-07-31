@@ -1,35 +1,44 @@
-# 🚁 Drone Mission Planner + Live Telemetry Dashboard
+# �️ AeroStack Mission Control
 
-A full-stack aerospace IoT application combining real-time drone telemetry tracking, mission planning with GPS waypoints, and advanced analytics dashboard. This project demonstrates integration of modern web technologies with IoT systems.
+AeroStack is a polished drone operations console with a dashboard, mission planner, live telemetry status, analytics, flight logs, and an interactive map for mission route visualization.
 
-## ✨ Features
+## ✨ Included Features
 
-### Core Features
-- **User Authentication**: Secure login/signup with JWT tokens
-- **Mission Planning**: Create and manage drone missions with GPS waypoints
-- **Live Telemetry**: Real-time drone tracking (altitude, speed, battery, GPS)
-- **Interactive Map**: Leaflet-based map with waypoint visualization
-- **Flight Analytics**: Dashboard with mission history and statistics
-- **Real-time Updates**: Socket.io for live data streaming
+- Dashboard with mission stats and telemetry cards
+- Mission planner for creating new drone missions
+- Interactive Leaflet map with route preview and no-fly zones
+- Live status panel for altitude, speed, GPS, battery, and signal
+- Analytics charts for altitude and battery trends
+- Flight log timeline
+- Local persistence so the experience works immediately in the browser
 
-### Advanced Features
-- Weather API integration
-- No-fly zone detection
-- AI route optimization (ready for implementation)
-- Drone collision alerts (ready for implementation)
-- Flight history and analytics
-- Image/video upload support (ready for implementation)
+## 🛠️ Tech Stack
 
-## 🏗️ Tech Stack
+- Frontend: React, Tailwind CSS, Leaflet, Chart.js
+- Backend: Node.js, Express, Socket.io
+- Storage: MongoDB-ready API layer plus local demo persistence
 
-| Component | Technology |
-|-----------|-----------|
-| Frontend | React 18, Tailwind CSS, Leaflet Maps |
-| Backend | Node.js, Express.js, Socket.io |
-| Database | MongoDB |
-| Real-time | Socket.io |
-| Maps | Leaflet / OpenStreetMap |
-| Authentication | JWT + bcryptjs |
+## ▶️ Run Locally
+
+### Frontend
+```bash
+cd frontend
+npm install
+npm start
+```
+
+Open http://localhost:3001
+
+### Backend
+```bash
+cd backend
+npm install
+npm run dev
+```
+
+## 📦 GitHub Notes
+
+This project is ready to be pushed to GitHub and used as a portfolio project.
 
 ## 📋 Project Structure
 
